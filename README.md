@@ -24,6 +24,7 @@ removing it permanently from the game. But don´t be fooled! Less pieces means l
 
 If further clarification about the game is needed, you may check https://pt.wikipedia.org/wiki/Lines_of_Action.
 
+
 Our coding project
 
 In this folder you will find six other directories and two files.
